@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "route_id": "B2",
+    "name": "Crosstown Loop B2",
+    "color": "#DC2626",
+    "stops": [
+      { "stop_id": "B2-S1", "name": "Battery Park", "coordinate": [-74.0154, 40.7033] },
+      { "stop_id": "B2-S2", "name": "Fulton Center", "coordinate": [-74.0079, 40.7104] },
+      { "stop_id": "B2-S3", "name": "Chinatown", "coordinate": [-73.9970, 40.7158] },
+      { "stop_id": "B2-S4", "name": "Lower East Side", "coordinate": [-73.9876, 40.7185] }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [-74.0154, 40.7033],
+      [-74.0115, 40.7069],
+      [-74.0079, 40.7104],
+      [-74.0025, 40.7131],
+      [-73.9970, 40.7158],
+      [-73.9920, 40.7172],
+      [-73.9876, 40.7185],
+      [-73.9970, 40.7158],
+      [-74.0079, 40.7104],
+      [-74.0154, 40.7033]
+    ]
+  }
+}

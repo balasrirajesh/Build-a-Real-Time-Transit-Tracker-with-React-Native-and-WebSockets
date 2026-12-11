@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+coverage/
+dist/
+build/
+.env
+packages/client/ios/Pods/
+packages/client/android/.gradle/
+packages/client/android/app/build/
+

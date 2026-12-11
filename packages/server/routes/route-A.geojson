@@ -1,0 +1,29 @@
+{
+  "type": "Feature",
+  "properties": {
+    "route_id": "A1",
+    "name": "Downtown Express A1",
+    "color": "#2563EB",
+    "stops": [
+      { "stop_id": "A1-S1", "name": "City Hall", "coordinate": [-74.0060, 40.7128] },
+      { "stop_id": "A1-S2", "name": "Canal St", "coordinate": [-74.0018, 40.7189] },
+      { "stop_id": "A1-S3", "name": "Houston St", "coordinate": [-73.9980, 40.7255] },
+      { "stop_id": "A1-S4", "name": "Union Square", "coordinate": [-73.9903, 40.7359] }
+    ]
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [-74.0060, 40.7128],
+      [-74.0042, 40.7156],
+      [-74.0018, 40.7189],
+      [-73.9998, 40.7221],
+      [-73.9980, 40.7255],
+      [-73.9945, 40.7304],
+      [-73.9903, 40.7359],
+      [-73.9945, 40.7304],
+      [-74.0018, 40.7189],
+      [-74.0060, 40.7128]
+    ]
+  }
+}

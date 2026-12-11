@@ -1,0 +1,21 @@
+services:
+  backend:
+    build:
+      context: ./packages/server
+      dockerfile: Dockerfile
+    container_name: transit-tracker-backend
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - HOST=0.0.0.0
+      - NODE_ENV=production
+      - BROADCAST_INTERVAL_MS=3000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+

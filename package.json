@@ -1,0 +1,15 @@
+{
+  "name": "real-time-transit-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time mobile transit tracker with React Native, Fastify, and WebSockets",
+  "scripts": {
+    "server:dev": "npm --prefix packages/server run dev",
+    "server:start": "npm --prefix packages/server start",
+    "server:test": "npm --prefix packages/server test",
+    "client:start": "npm --prefix packages/client start",
+    "client:test": "npm --prefix packages/client test",
+    "test": "npm run server:test && npm run client:test"
+  }
+}
+
