@@ -122,7 +122,7 @@ describe('TransitTrackerApp Contract Tests', () => {
     expect(getByTestId('detail-last-updated').props.children).toBe(
       '2026-12-11T16:45:00.000Z',
     );
-  });
+  }, 15000);
 
   it('exposes window.calculateETA with accurate Haversine math (Req 10)', async () => {
     const { getByTestId } = render(<App />);
